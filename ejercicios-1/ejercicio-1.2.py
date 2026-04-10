@@ -8,7 +8,7 @@ palabras_separadas = frase.split(" ")
 cantidad_de_palabras = len(palabras_separadas)
 
 # En caso de que tarde mas de un minuto en decirlo, le decimes que pare un poco
-if cantidad_de_palabras > 120:
+if cantidad_de_palabras > 60:
     print("Para flaco, tampoco te pedi un testamento")
 
 # Calculamos cuanto tardaria en decir las palabras y se lo decimos

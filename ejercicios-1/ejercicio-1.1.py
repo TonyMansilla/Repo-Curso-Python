@@ -41,5 +41,3 @@ print("Ver 10 horas de: ")
 print(f' - este curso equivale a ver {otros_cursos_promedio * 100 // dalto_curso / 10} horas de otros cursos')
 print(f' - otros cursos equivale a ver {dalto_curso * 100 // otros_cursos_promedio / 10} horas de este curso')
 print("-----------------------------")
-
-
