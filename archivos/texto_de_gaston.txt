@@ -1,0 +1,10 @@
+Hola, este es un nuevo texto creado por Gaston
+Esta es la segunda linea del nuevo texto
+Esta es la tercera linea del nuevo texto
+
+Esta es la linea numero 1 agregada al archivo
+Esta es la linea numero 2 agregada al archivo
+Esta es la linea numero 3 agregada al archivo
+Esta es la linea numero 4 agregada al archivo
+Esta es la linea numero 5 agregada al archivo
+Esta es la linea numero 6 agregada al archivo
