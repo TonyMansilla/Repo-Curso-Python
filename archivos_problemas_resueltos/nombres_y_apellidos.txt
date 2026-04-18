@@ -1,0 +1,17 @@
+Los datos son: 
+
+Nombre: Gaston
+Apellido: Mansilla
+-------------
+Nombre: Lucas
+Apellido: Segura
+-------------
+Nombre: Camila
+Apellido: Fraga
+-------------
+Nombre: Manuela
+Apellido: Herlizcka
+-------------
+Nombre: Juan
+Apellido: Perez
+-------------
